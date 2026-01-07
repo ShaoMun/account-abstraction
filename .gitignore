@@ -31,7 +31,17 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
+.env.local
+.env*.local
+
+# Keep example env files
+!.env.local.example
+
+# deployment artifacts
+/artifacts
+/cache
+/deployments/*.json
+!deployments/mantle-sepolia.json
 
 # vercel
 .vercel

@@ -1,0 +1,11 @@
+{
+  "network": "mantle-sepolia",
+  "chainId": 5003,
+  "deployedAt": "2026-01-06T19:57:49.706Z",
+  "contracts": {
+    "EntryPoint": "0x5FF137D4b0FDCD49DcA30c7CF57E578a026d2789",
+    "SimpleAccount": "0x7325dA409a5B9968C7beBF84d80311E0E263EE77",
+    "SimpleAccountFactory": "0x7c4d0215d5DffDab6c439075B48a1636754c8b26"
+  },
+  "deployer": "0x1206B089D58A6D895d5586bC4E899F55Dc951C98"
+}
